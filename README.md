@@ -50,10 +50,14 @@ A full-stack food ordering application featuring restaurant listings, menu brows
 
 ## 📜 Certifications
 
-- Microsoft Azure Fundamentals
-- Hashgraph Developer Course — The Hashgraph Association
-- Introduction to Internet of Things — NPTEL
-- Hackathon Participation — Unstop
+
+## 📜 Certifications
+
+- [Microsoft Azure Fundamentals](https://drive.google.com/file/d/16o4owfrCp2qMCE6xaFOERSMOBqrNc3x8/view?usp=sharing)
+- [Hashgraph Developer Course — The Hashgraph Association](https://drive.google.com/file/d/1um0lPhgcwU1_BDdaz7sAdQhbSfXUl8Of/view?usp=sharing)
+- [Introduction to Internet of Things — NPTEL](https://drive.google.com/file/d/17N849zJYQCgXa4XU4XCNQqy3aah8ClqO/view?usp=sharing)
+- [Hackathon Participation — Unstop](https://unstop.com/certificate-preview/534ee8c7-4cba-4ae0-a353-4c9f189892bb)
+
 
 ## 🤝 Connect With Me
 
