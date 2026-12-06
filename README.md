@@ -1,0 +1,66 @@
+# Muskan Kumari — Personal Portfolio
+
+Welcome to my personal portfolio! I'm **Muskan Kumari**, a Computer Science and Engineering student specializing in Artificial Intelligence at Parul University, Vadodara.
+
+I'm interested in building scalable software applications, full-stack web development, and AI-powered solutions.
+
+🌐 **Live Portfolio:** [View Website](https://guptamuskan21.github.io/my-portfolio/)
+
+## 👩‍💻 About Me
+
+- 🎓 B.Tech in Computer Science & Engineering (Artificial Intelligence)
+- 🏫 Parul University, Vadodara
+- 📅 Expected Graduation: 2027
+- 💡 Interested in AI/ML, backend development and full-stack engineering
+- 🚀 Enjoy building practical applications and learning new technologies
+
+## 🛠️ Technical Skills
+
+**Programming Languages:** Python, Java, C, C++, JavaScript
+
+**Frontend:** HTML5, CSS3, React.js
+
+**Backend:** Python, FastAPI, Flask, Django, Django REST Framework, Node.js, Express.js
+
+**Databases:** MongoDB, MySQL, PostgreSQL, Neon PostgreSQL
+
+**AI & Machine Learning:** Machine Learning, Deep Learning, NLP, Google Gemini API
+
+**Tools & Platforms:** Git, GitHub, VS Code, Postman, Render, Vercel
+
+## 🚀 Featured Projects
+
+### 1. Codexa
+**AI Code Translator, Compiler & Debugger**
+
+An AI-powered browser-based coding platform that helps users translate code between programming languages, analyze code, debug errors and execute programs.
+
+**Technologies:** React.js, CodeMirror 6, Python, Django REST Framework, Gemini API, Judge0 CE API, PostgreSQL.
+
+🔗 [Live Demo](https://codexa-virid.vercel.app/)
+
+### 2. FoodieHub
+**Full-Stack Food Ordering Platform**
+
+A full-stack food ordering application featuring restaurant listings, menu browsing, online order placement, user authentication and administrator functionality.
+
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, JWT.
+
+🔗 [Live Demo](https://foodiehub-oqrd.onrender.com/)
+
+## 📜 Certifications
+
+- Microsoft Azure Fundamentals
+- Hashgraph Developer Course — The Hashgraph Association
+- Introduction to Internet of Things — NPTEL
+- Hackathon Participation — Unstop
+
+## 🤝 Connect With Me
+
+- **GitHub:** [guptamuskan21](https://github.com/guptamuskan21)
+- **LinkedIn:** [Muskan Kumari](https://www.linkedin.com/in/muskan1122/)
+- **Email:** [muskan.gupta12161@gmail.com](mailto:muskan.gupta12161@gmail.com)
+
+---
+
+⭐ Thank you for visiting my portfolio!
