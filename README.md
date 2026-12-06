@@ -31,25 +31,24 @@ I'm interested in building scalable software applications, full-stack web develo
 ## 🚀 Featured Projects
 
 ### 1. Codexa
+
 **AI Code Translator, Compiler & Debugger**
 
 An AI-powered browser-based coding platform that helps users translate code between programming languages, analyze code, debug errors and execute programs.
 
 **Technologies:** React.js, CodeMirror 6, Python, Django REST Framework, Gemini API, Judge0 CE API, PostgreSQL.
 
-🔗 [Live Demo](https://codexa-virid.vercel.app/)
+🔗 [Live Demo](https://codexa-virid.vercel.app/) | [GitHub](https://github.com/guptamuskan21/Codexa)
 
 ### 2. FoodieHub
+
 **Full-Stack Food Ordering Platform**
 
 A full-stack food ordering application featuring restaurant listings, menu browsing, online order placement, user authentication and administrator functionality.
 
 **Technologies:** HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, JWT.
 
-🔗 [Live Demo](https://foodiehub-oqrd.onrender.com/)
-
-## 📜 Certifications
-
+🔗 [Live Demo](https://foodiehub-oqrd.onrender.com/) | [GitHub](https://github.com/guptamuskan21/FoodieHub)
 
 ## 📜 Certifications
 
@@ -57,7 +56,6 @@ A full-stack food ordering application featuring restaurant listings, menu brows
 - [Hashgraph Developer Course — The Hashgraph Association](https://drive.google.com/file/d/1um0lPhgcwU1_BDdaz7sAdQhbSfXUl8Of/view?usp=sharing)
 - [Introduction to Internet of Things — NPTEL](https://drive.google.com/file/d/17N849zJYQCgXa4XU4XCNQqy3aah8ClqO/view?usp=sharing)
 - [Hackathon Participation — Unstop](https://unstop.com/certificate-preview/534ee8c7-4cba-4ae0-a353-4c9f189892bb)
-
 
 ## 🤝 Connect With Me
 
