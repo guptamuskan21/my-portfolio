@@ -120,6 +120,17 @@ header {
     transform: translateY(-2px);
 }
 
+/* Hamburger button: hidden on desktop */
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--navy);
+    font-size: 25px;
+    cursor: pointer;
+}
+
 /* HERO */
 
 .hero {
@@ -795,40 +806,81 @@ header {
     }
 }
 
-/* MOBILE */
+/* MOBILE NAVIGATION AND LAYOUT */
 
 @media (max-width: 650px) {
+
     .section {
         padding: 75px 6%;
     }
 
+    /* Mobile navbar */
+
     .navbar {
-        padding: 14px 5%;
+        position: relative;
+        min-height: 68px;
+        padding: 12px 5%;
+        display: flex;
         flex-wrap: wrap;
-        gap: 13px;
+        justify-content: space-between;
+        gap: 12px;
     }
 
     .logo {
         font-size: 23px;
     }
 
-    .nav-links {
-        order: 3;
-        width: 100%;
+    .menu-toggle {
+        display: flex;
+        align-items: center;
         justify-content: center;
-        flex-wrap: wrap;
-        gap: 13px 19px;
+        width: 42px;
+        height: 42px;
+        margin-left: auto;
+        border-radius: 9px;
+        transition: background 0.2s ease;
     }
 
-    .nav-links a {
-        font-size: 12px;
+    .menu-toggle:hover {
+        background: var(--primary-light);
     }
 
     .nav-button {
-        margin-left: auto;
-        font-size: 12px;
-        padding: 9px 13px;
+        display: none;
     }
+
+    .nav-links {
+        display: none;
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 0;
+        border-top: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 11px 12px;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+
+    .nav-links a:hover {
+        background: var(--primary-light);
+    }
+
+    /* Hero */
 
     .hero {
         min-height: auto;
@@ -907,6 +959,8 @@ header {
         left: 0;
     }
 
+    /* Other sections */
+
     .section-heading {
         margin-bottom: 38px;
     }
@@ -934,12 +988,13 @@ header {
 /* SMALL PHONES */
 
 @media (max-width: 380px) {
+
     .nav-links {
-        gap: 10px 13px;
+        gap: 0;
     }
 
     .nav-links a {
-        font-size: 11px;
+        font-size: 13px;
     }
 
     .about-details {
@@ -964,7 +1019,6 @@ header {
         padding: 22px;
     }
 }
-
 
 /* Scroll reveal animation */
 

@@ -8,7 +8,62 @@ document.addEventListener("DOMContentLoaded", () => {
         yearElement.textContent = new Date().getFullYear();
     }
 
-    // 2. Smooth scrolling for internal navigation links
+    // 2. Mobile hamburger menu
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    if (menuToggle && navLinks) {
+
+        menuToggle.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("active");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            const menuIcon = menuToggle.querySelector("i");
+
+            if (menuIcon) {
+                menuIcon.classList.toggle("fa-bars", !isOpen);
+                menuIcon.classList.toggle("fa-times", isOpen);
+            }
+        });
+
+        // Close menu after clicking a navigation link
+        navLinks.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("active");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                const menuIcon = menuToggle.querySelector("i");
+
+                if (menuIcon) {
+                    menuIcon.classList.remove("fa-times");
+                    menuIcon.classList.add("fa-bars");
+                }
+            });
+        });
+
+        // Close menu when clicking outside it
+        document.addEventListener("click", (event) => {
+            if (
+                !menuToggle.contains(event.target) &&
+                !navLinks.contains(event.target)
+            ) {
+                navLinks.classList.remove("active");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                const menuIcon = menuToggle.querySelector("i");
+
+                if (menuIcon) {
+                    menuIcon.classList.remove("fa-times");
+                    menuIcon.classList.add("fa-bars");
+                }
+            }
+        });
+    }
+
+    // 3. Smooth scrolling for internal navigation links
     document.querySelectorAll('a[href^="#"]').forEach((link) => {
         link.addEventListener("click", (event) => {
             const targetId = link.getAttribute("href");
@@ -19,6 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             if (target) {
                 event.preventDefault();
+
                 target.scrollIntoView({
                     behavior: "smooth",
                     block: "start"
@@ -27,7 +83,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // 3. Reveal sections when they enter the screen
+    // 4. Reveal sections when they enter the screen
     const revealElements = document.querySelectorAll(
         ".section-heading, .about-content, .skill-category, .project-card, .certificate-card, .contact-card"
     );
@@ -37,6 +93,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     if ("IntersectionObserver" in window) {
+
         const observer = new IntersectionObserver(
             (entries, observerInstance) => {
                 entries.forEach((entry) => {
@@ -54,10 +111,13 @@ document.addEventListener("DOMContentLoaded", () => {
         revealElements.forEach((element) => {
             observer.observe(element);
         });
+
     } else {
+
         revealElements.forEach((element) => {
             element.classList.add("visible");
         });
+
     }
 
 });
