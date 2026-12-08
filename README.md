@@ -50,6 +50,16 @@ A full-stack food ordering application featuring restaurant listings, menu brows
 
 🔗 [Live Demo](https://foodiehub-oqrd.onrender.com/) | [GitHub](https://github.com/guptamuskan21/FoodieHub)
 
+### 3. SkyCast
+
+**Real-Time Weather Dashboard**
+
+A responsive weather dashboard that provides real-time weather information, city search, current location detection and five-day forecasts with Celsius and Fahrenheit support.
+
+**Technologies:** React.js, JavaScript, Vite, CSS3, OpenWeatherMap API, Lucide React.
+
+🔗 [Live Demo](https://skycast-one-puce.vercel.app/) | [GitHub](https://github.com/guptamuskan21/SkyCast)
+
 ## 📜 Certifications
 
 - [Microsoft Azure Fundamentals](https://drive.google.com/file/d/16o4owfrCp2qMCE6xaFOERSMOBqrNc3x8/view?usp=sharing)
